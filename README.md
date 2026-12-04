@@ -159,3 +159,41 @@ Through this project, I gained practical experience in transforming job market d
 This repository is a fork of a collaborative academic group project. Credit is shared among the original project team members.
 
 Original repository: [AI & Data Science Job Dashboard](https://github.com/sravyajasthi/ai-data-science-job-dashboard)
+
+
+---
+
+## Dashboard Screenshots
+
+### 1. Dashboard Overview
+![Dashboard Overview](images/dashboard_overview.png)
+
+### 2. Job Opportunities by Category
+![Job Category Distribution](images/job_category_distribution.png)
+
+### 3. Location-Based Analysis
+![Location Analysis](images/location_analysis.png)
+
+### 4. Top In-Demand Technical Skills
+![Technical Skills](images/top_technical_skills.png)
+
+### 5. Top Hiring Companies
+![Top Hiring Companies](images/top_hiring_companies.png)
+
+### 6. Job Posting Details
+![Job Posting Details](images/job_posting_details.png)
+
+---
+
+## Key Findings
+
+- Total collected job records: 137
+- Data Scientist: 59 records (43.1%)
+- Machine Learning Engineer: 40 records (29.2%)
+- AI Engineer: 38 records (27.7%)
+- Identified frequently requested technical skills across AI and Data Science roles.
+- Analyzed hiring companies and geographical job distributions.
+
+**Data Source:** Adzuna API
+
+**Note:** Results are based on the collected dataset rather than current live job market statistics.
