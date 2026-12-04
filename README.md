@@ -129,3 +129,33 @@ GitHub: https://github.com/sravyajasthi
 ---
 
 *Group 3 Project — AI and Data Science Job Dashboard*
+## My Individual Contributions
+
+This project was developed collaboratively as part of an academic group project. My primary responsibilities focused on data management, exploratory data analysis, skill extraction and data visualization.
+
+- **Data Storage:** Managed and organized collected job market data in CSV format for further analysis.
+- **Exploratory Data Analysis (EDA):** Used Python and Pandas to analyze job categories, hiring companies, geographical distributions and employment trends.
+- **Skill Extraction:** Extracted relevant technical skills from job descriptions, including Python, Machine Learning, Artificial Intelligence, Generative AI and Large Language Models.
+- **Skill Demand Analysis:** Analyzed skill frequencies to identify the most in-demand technical skills across AI Engineer, Data Scientist and Machine Learning Engineer roles.
+- **Data Visualization:** Developed interactive charts using Plotly to communicate job market trends and analytical findings.
+
+## Technical Skills Applied
+
+- Python
+- Pandas
+- Exploratory Data Analysis (EDA)
+- CSV Data Management
+- Text Processing and Skill Extraction
+- Statistical and Frequency Analysis
+- Plotly
+- Interactive Data Visualization
+
+## Learning Outcomes
+
+Through this project, I gained practical experience in transforming job market data into meaningful insights, identifying industry skill requirements and presenting analytical results through interactive visualizations.
+
+## Project Acknowledgments
+
+This repository is a fork of a collaborative academic group project. Credit is shared among the original project team members.
+
+Original repository: [AI & Data Science Job Dashboard](https://github.com/sravyajasthi/ai-data-science-job-dashboard)
