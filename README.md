@@ -112,6 +112,25 @@ The dashboard can display the committed CSV dataset without making a new API req
 - Skills are detected using keyword matching.
 - Job listings are not independently verified as currently open.
 
+## Computational Resource Requirements
+
+The AI and Data Science Job Dashboard is designed to operate efficiently on a standard laptop or desktop computer without requiring specialized computing infrastructure.
+
+| Resource | Recommended Configuration |
+|---|---|
+| Processor | Dual-core CPU or higher |
+| RAM | 4 GB minimum, 8 GB recommended |
+| Storage | 1 GB available disk space |
+| GPU | Not required |
+| Software | Python, Pandas, Streamlit and Plotly |
+| Network | Internet connection for API data collection |
+
+**Data Analysis:** Python and Pandas are used for data cleaning, keyword extraction, skill frequency analysis, and data aggregation. Since the current dataset contains only 137 job records, the analysis requires relatively little processing power and memory.
+
+**Dashboard Display:** Streamlit and Plotly provide interactive visualizations, charts, and filtering options through a web browser. The current dashboard can run locally without requiring cloud computing infrastructure.
+
+**Scalability:** If the dataset grows significantly, additional CPU and memory resources may be required. Techniques such as caching, database integration, parallel processing, and cloud deployment can help improve performance and support larger datasets and multiple concurrent users.
+
 ## 🔮 Future Improvements
 
 - Automated data refresh
